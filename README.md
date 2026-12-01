@@ -1,35 +1,20 @@
 # 📖 Grimório de RPG
 
-> Um site desenvolvido em **Django** para gerir fichas, regras e personagens de RPG.
+> Um site desenvolvido em **Django** para gerir fichas e personagens de RPG.
 
 ## ✨ O que o site faz
 
-- 🧙 **Lista os personagens e grimórios** cadastrados
-- 🔎 **Abre a página de detalhes** de cada item
-- ⭐ **Dá estrelas/pontos** aos registos (guardados no banco de dados)
-- ➕ **Cadastra novos itens**, com um formulário validado pelo Django
-- 🎟️ **Conta quantas visitas** fizeste ao site (usando a sessão)
-
----
-
-## 🧱 Bases tecnológicas praticadas
-
-| Base | Onde aparece no projeto |
-|---|---|
-| **Renderização de HTML** | `render()` transforma templates em páginas |
-| **Templates e estilização** | `base.html`, `home.html` e `style.css` |
-| **Componentes** | `_card.html` e `_menu.html` com `{% include %}` |
-| **Estados** | Banco de dados (registos e estrelas) e sessão (entradas) |
-| **Roteamento e navegação** | `urls.py`, rotas com parâmetro e `{% url %}` |
-| **Formulários e validação** | `JogoForm` com regras de limpeza de dados |
+- 🧙 **Estrutura base em Django** configurada e pronta a executar
+- 🗂️ **Gestão de personagens e modelos** definidos no banco de dados
+- ⚙️ **Painel administrativo** integrado para controlo de registos
 
 ---
 
 ## 🛠️ Tecnologias
 
-- [Python](https://www.python.org/) 3.10+
+- [Python](https://www.python.org/) 3.10 ou superior
 - [Django](https://www.djangoproject.com/)
-- HTML, CSS e SQLite
+- SQLite (banco de dados integrado)
 
 ---
 
@@ -52,7 +37,7 @@ pip install django
 python manage.py makemigrations
 python manage.py migrate
 
-# 5. (Opcional) Crie um usuário administrador
+# 5. Crie um usuário administrador para o painel
 python manage.py createsuperuser
 
 # 6. Inicie o servidor
@@ -60,19 +45,7 @@ python manage.py runserver
 
 ```
 
-Abra **http://127.0.0.1:8000** no navegador para ver o projeto em funcionamento!
-
----
-
-## 🗺️ Rotas do site
-
-| Endereço | O que mostra | Apelido (`name`) |
-| --- | --- | --- |
-| `/` | Página inicial / Lista | `home` |
-| `/jogo/<id>/` | Detalhes do item | `detalhe` |
-| `/jogo/<id>/estrela/` | Adiciona uma estrela (POST) | `estrela` |
-| `/novo/` | Formulário de cadastro | `cadastrar` |
-| `/admin/` | Painel administrativo | — |
+Abra **http://127.0.0.1:8000** ou **http://127.0.0.1:8000/admin** no navegador.
 
 ---
 
@@ -83,23 +56,10 @@ grimorio-rpg/
 ├── manage.py
 ├── grimorio/                # Configurações do projeto
 │   ├── settings.py
-│   └── urls.py
 └── personagens/             # App principal
     ├── models.py
     ├── views.py
-    ├── urls.py
-    ├── forms.py
     ├── admin.py
-    ├── templates/personagens/
-    │   ├── base.html
-    │   ├── home.html
-    │   ├── detalhe.html
-    │   ├── cadastrar.html
-    │   ├── _card.html
-    │   └── _menu.html
-    └── static/personagens/
-        └── style.css
-
-```
+    └── apps.py
 
 ```
