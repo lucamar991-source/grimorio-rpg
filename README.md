@@ -56,6 +56,7 @@ grimorio-rpg/
 ├── manage.py
 ├── grimorio/                # Configurações do projeto
 │   ├── settings.py
+|   ├── urls.py
 └── personagens/             # App principal
     ├── models.py
     ├── views.py
