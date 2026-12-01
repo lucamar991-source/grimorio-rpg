@@ -22,7 +22,7 @@
 
 ```bash
 # 1. Clone o repositório
-git clone [https://github.com/lucamar991-source/grimorio-rpg.git](https://github.com/lucamar991-source/grimorio-rpg.git)
+git clone https://github.com/lucamar991-source/grimorio-rpg.git
 cd grimorio-rpg
 
 # 2. Crie e ative o ambiente virtual
